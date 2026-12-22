@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://josegarciatransfers.com/", "permanent": false },
+    { "source": "/:path*", "destination": "https://josegarciatransfers.com/:path*", "permanent": false }
+  ]
+}

@@ -1,3 +1,5 @@
+> **Esta web se unió a https://josegarciatransfers.com/ el 22/12/2026.** El código vigente está en el repositorio `jose-garcia-transfers`. Aquí solo queda la redirección (`vercel.json`).
+
 # José García Transporte — Sistema de reservas
 
 Formulario de reservas para clientes. El cliente elige su traslado, ve la tarifa y envía la solicitud por WhatsApp a **+1 829-818-2426**. El formulario **no confirma reservas**: la confirmación la da José Manuel García por WhatsApp.
